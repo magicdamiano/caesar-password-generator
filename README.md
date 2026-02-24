@@ -1,4 +1,4 @@
-# 🔐 Caesar Cipher Password Generator
+# Caesar Cipher Password Generator
 
 This project is a simple password generator that applies a Caesar cipher shift to a base word and mixes in random digits and symbols.
 
